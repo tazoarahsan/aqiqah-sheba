@@ -131,6 +131,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .package-card.featured .package-btn-primary { background: var(--gold-500); }
   .cta-band .btn-primary, .popular-tag { background: var(--gold-500); color: var(--green-900); }
   .compare-table thead th.featured { background: #7f6018; }
+/* === iPhone Safari edge fix === */
+  .nav { background: #fbf7ec; }
+  .nav::before { content: ''; position: absolute; left: 0; right: 0; bottom: 100%; height: 160px; background: #fbf7ec; pointer-events: none; }
 </style>
 </head>
 <body>

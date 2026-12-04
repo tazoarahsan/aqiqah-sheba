@@ -819,6 +819,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   .package-price-local { font-size: 15px; font-weight: 600; color: var(--muted); margin: -4px 0 6px; }
   .package-card.featured .package-price-local { color: rgba(247, 241, 227, 0.8); }
+/* === iPhone Safari edge fix === */
+  /* On newer iPhones, Safari draws the page behind the status bar and its floating toolbar,
+     around the fixed header and the bottom order bar. Solid backgrounds plus a cover strip
+     above the header and below the bottom bar stop content from showing through. */
+  .nav { background: #f7f1e3; }
+  .nav::before { content: ''; position: absolute; left: 0; right: 0; bottom: 100%; height: 160px; background: #f7f1e3; pointer-events: none; }
+  .mobile-order-bar::after, .mobile-bar::after { content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 160px; background: #f7f1e3; pointer-events: none; }
 </style>
 </head>
 <body>

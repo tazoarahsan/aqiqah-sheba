@@ -290,6 +290,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     html { scroll-behavior: auto; }
     .trust-badge, .trust-badge-inner { animation: none; }
   }
+/* === iPhone Safari edge fix === */
+  header::before { content: ''; position: absolute; left: 0; right: 0; bottom: 100%; height: 160px; background: #f7f1e3; pointer-events: none; }
+  .mobile-bar::after { content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 160px; background: #f7f1e3; pointer-events: none; }
 </style>
 </head>
 <body>
