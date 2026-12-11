@@ -261,5 +261,6 @@ html[data-ui="bn"] .ui-en, html[data-ui="bn"] .ui-en-i { display: none; }
 }
 
 /* === iPhone Safari edge fix === */
-.nav { background: #f7f1e3; }
-.nav::before { content: ''; position: absolute; left: 0; right: 0; bottom: 100%; height: 160px; background: #f7f1e3; pointer-events: none; }
+body::before { display: none !important; }
+html { background-color: #f7f1e3; }
+.nav { background-color: #f7f1e3; -webkit-backdrop-filter: none; backdrop-filter: none; }
